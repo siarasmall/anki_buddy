@@ -35,4 +35,4 @@ pip install PyQt6 && QT_QPA_PLATFORM=offscreen python3 tools/check_overlay_offsc
 ```
 
 \
-This project is open source; it can be forked at TODO: insert GH link
+This project is open source; it can be viewed and forked at https://github.com/siarasmall/anki_buddy.
