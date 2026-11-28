@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "quiet_mode": false,
+  "celebrate_enabled": true,
+  "celebrate_streak": 5,
+  "celebrate_cooldown_minutes": 10,
+  "support_enabled": true,
+  "support_window": 12,
+  "support_again_ratio": 0.5,
+  "support_cooldown_minutes": 30,
+  "support_messages": [
+    "You got this!",
+    "Slay"
+  ],
+  "overlay_corner": "bottom_right",
+  "overlay_margin_px": 24,
+  "overlay_size_px": 200,
+  "animation_pairs": [
+    {
+      "name": "cat",
+      "frame_a": "assets/anki_buddy_a.png",
+      "frame_b": "assets/anki_buddy_b.png"
+    }
+  ],
+  "active_pairs": [],
+  "animation_duration_ms": 3000,
+  "animation_frame_interval_ms": 150,
+  "animation_float_px": 220,
+  "message_duration_ms": 6000
+}

@@ -1,0 +1,38 @@
+# Anki Buddy
+
+An Anki add-on. While you review cards:
+
+- **Doing well** (5 Good/Easy answers in a row): a two-frame clapping animation alternates while it floats up and fades out from a corner of the screen.
+- **Struggling** (half of the last 12 _review_ cards answered Again): a support message appears and fades out from a corner in the screen.
+
+The overlay is click-through and never takes focus, so it doesn't interrupt your studying. \
+Everything is configurable in the add-on's config, and Tools → Anki Buddy → Quiet mode turns off popups. See "Customization" below for more details.
+
+## Installation (macOS)
+
+Built and tested against **Anki 26.09** (Python 3.13.15, Qt 6.11.4).
+
+1. Open Anki, then **Tools → Add-ons → Install from file** and choose `anki_buddy.ankiaddon`.
+2. Restart Anki.
+3. You can select **Tools → Anki Buddy → Preview the clap** and **Preview an encouraging message** to test before using.
+
+## Customization
+
+To change and personalize settings: Tools → Add-ons → select Anki Buddy → **Config**. Everything can be configured, from the clapping animation to the support messages. To personalize the clapping animation, see `config.md` for the `animation_pairs` / `active_pairs` keys and an example.
+
+Image requirements:
+
+- Two images with a transparent background, roughly the same size. One should display the subject with hands apart, and one should display the subject with hands together.
+- PNG format.
+
+## Development
+
+```
+python3 -m unittest discover -s tests -t .      # unit tests
+python3 tools/build.py                          # writes dist/anki_buddy.ankiaddon
+python3 tools/make_placeholder_frames.py        # regenerate the placeholder frames
+pip install PyQt6 && QT_QPA_PLATFORM=offscreen python3 tools/check_overlay_offscreen.py
+```
+
+\
+This project is open source; it can be forked at TODO: insert GH link
