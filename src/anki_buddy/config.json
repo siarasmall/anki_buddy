@@ -20,9 +20,14 @@
       "name": "cat",
       "frame_a": "assets/anki_buddy_a.png",
       "frame_b": "assets/anki_buddy_b.png"
-    }
+    },
+    {
+      "name": "wobbles",
+      "frame_a": "assets/Wobbles_clap_a.png",
+      "frame_b": "assets/Wobbles_clap_b.png"
+    } 
   ],
-  "active_pairs": [],
+  "active_pairs": ["wobbles"],
   "animation_duration_ms": 3000,
   "animation_frame_interval_ms": 150,
   "animation_float_px": 220,
