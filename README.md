@@ -12,9 +12,10 @@ Everything is configurable in the add-on's config, and Tools → Anki Buddy → 
 
 Built and tested against **Anki 26.09** (Python 3.13.15, Qt 6.11.4).
 
-1. Open Anki, then **Tools → Add-ons → Install from file** and choose `anki_buddy.ankiaddon`.
-2. Restart Anki.
-3. You can select **Tools → Anki Buddy → Preview the clap** and **Preview an encouraging message** to test before using.
+1. On the Github repository, click **Code → Download ZIP**. Unzip the downloaded file and note the installation path.
+2. Open Anki, then **Tools → Add-ons → Install from file** and choose `anki_buddy.ankiaddon` from whatever path you installed it to.
+3. Restart Anki.
+4. You can select **Tools → Anki Buddy → Preview the clap** and **Preview an encouraging message** to test before using.
 
 ## Customization
 
