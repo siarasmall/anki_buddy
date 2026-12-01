@@ -19,7 +19,9 @@ Built and tested against **Anki 26.09** (Python 3.13.15, Qt 6.11.4).
 
 ## Customization
 
-To change and personalize settings: Tools → Add-ons → select Anki Buddy → **Config**. Everything can be configured, from the clapping animation to the support messages. To personalize the clapping animation, see `config.md` for the `animation_pairs` / `active_pairs` keys and an example.
+To change and personalize settings: Tools → Add-ons → select Anki Buddy → **Config**. Everything can be configured, from the clapping animation to the support messages. When you open the config in the Tools bar, there will be more detailed instructions about each configurable value and how you can customize it. 
+
+To personalize the clapping animation, see `config.md` for the `animation_pairs` / `active_pairs` keys and an example.
 
 Image requirements:
 
